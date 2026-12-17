@@ -2,6 +2,14 @@
 
 ![Awesome Open Banking Account Linking Banner](assets/banner.svg)
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
+<p align="right">
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 ## Top Open Banking & Account Linking Ecosystem 🌍
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
@@ -109,3 +117,28 @@ Star the repo if you find it useful! ⭐
 **Made for fintech developers, product engineers, and teams evaluating open banking account linking and bank data aggregation infrastructure.** 🚀
 
 Let's be honest about the gap between open-source connectors and licensed aggregator connectivity. 🤝
+
+---
+
+## ⭐ Star History
+
+<a href="https://star-history.dera.page/#ishandutta2007/Awesome-Open-Banking-Account-Linking&type=date&legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Open-Banking-Account-Linking&type=date&legend=top-left&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Open-Banking-Account-Linking&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Open-Banking-Account-Linking&type=date&legend=top-left" />
+  </picture>
+</a>
+
+---
+
+## ☕ Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** for your own use
+- 📤 **Sharing** with fellow fintech developers
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this resource updated and maintained for the community. Thank you! 🙏
