@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Awesome Open Banking Account Linking - Connecting Banks to Apps">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+
+    <!-- Animated flowing lines -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Pulse glow for nodes -->
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#06b6d4" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Data packet gradient -->
+    <linearGradient id="packetGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <!-- Mask for title protection -->
+    <mask id="titleMask">
+      <rect x="0" y="0" width="1200" height="300" fill="white"/>
+      <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" fill="black">Awesome Open Banking</text>
+      <text x="600" y="185" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="500" fill="black">Account Linking Ecosystem</text>
+    </mask>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+
+  <!-- Animated grid pattern (subtle) -->
+  <g opacity="0.03">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="300" fill="url(#grid)">
+      <animate attributeName="x" from="0" to="40" dur="20s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Floating nodes network (background animation) -->
+  <g id="networkNodes">
+    <!-- Node 1 -->
+    <circle cx="150" cy="80" r="4" fill="#06b6d4" opacity="0.6">
+      <animate attributeName="r" values="4;6;4" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Node 2 -->
+    <circle cx="300" cy="60" r="3" fill="#3b82f6" opacity="0.5">
+      <animate attributeName="r" values="3;5;3" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Node 3 -->
+    <circle cx="450" cy="100" r="4" fill="#8b5cf6" opacity="0.6">
+      <animate attributeName="r" values="4;6;4" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Node 4 -->
+    <circle cx="600" cy="50" r="3" fill="#22d3ee" opacity="0.5">
+      <animate attributeName="r" values="3;5;3" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Node 5 -->
+    <circle cx="750" cy="80" r="4" fill="#a855f7" opacity="0.6">
+      <animate attributeName="r" values="4;6;4" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Node 6 -->
+    <circle cx="900" cy="60" r="3" fill="#06b6d4" opacity="0.5">
+      <animate attributeName="r" values="3;5;3" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Node 7 -->
+    <circle cx="1050" cy="90" r="4" fill="#3b82f6" opacity="0.6">
+      <animate attributeName="r" values="4;6;4" dur="3.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3.3s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Bottom row nodes -->
+    <circle cx="200" cy="220" r="3" fill="#22d3ee" opacity="0.5">
+      <animate attributeName="r" values="3;5;3" dur="2.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="240" r="4" fill="#a855f7" opacity="0.6">
+      <animate attributeName="r" values="4;6;4" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="210" r="3" fill="#06b6d4" opacity="0.5">
+      <animate attributeName="r" values="3;5;3" dur="2.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="230" r="4" fill="#3b82f6" opacity="0.6">
+      <animate attributeName="r" values="4;6;4" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="220" r="3" fill="#22d3ee" opacity="0.5">
+      <animate attributeName="r" values="3;5;3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Animated connection lines between nodes -->
+  <g stroke="url(#flowGradient)" stroke-width="1.5" opacity="0.4" fill="none">
+    <path d="M150,80 Q225,70 300,60">
+      <animate attributeName="stroke-dashoffset" from="200" to="0" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="20,100;100,20;20,100" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M300,60 Q375,80 450,100">
+      <animate attributeName="stroke-dashoffset" from="200" to="0" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="20,100;100,20;20,100" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M450,100 Q525,75 600,50">
+      <animate attributeName="stroke-dashoffset" from="200" to="0" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="20,100;100,20;20,100" dur="4.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M600,50 Q675,65 750,80">
+      <animate attributeName="stroke-dashoffset" from="200" to="0" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="20,100;100,20;20,100" dur="3.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M750,80 Q825,70 900,60">
+      <animate attributeName="stroke-dashoffset" from="200" to="0" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="20,100;100,20;20,100" dur="3.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M900,60 Q975,75 1050,90">
+      <animate attributeName="stroke-dashoffset" from="200" to="0" dur="4.1s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="20,100;100,20;20,100" dur="4.1s" repeatCount="indefinite"/>
+    </path>
+    <!-- Cross connections -->
+    <path d="M300,60 Q350,140 400,240" stroke-dasharray="15,80">
+      <animate attributeName="stroke-dashoffset" from="150" to="0" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M600,50 Q600,130 600,210" stroke-dasharray="15,80">
+      <animate attributeName="stroke-dashoffset" from="150" to="0" dur="4.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M750,80 Q775,155 800,230" stroke-dasharray="15,80">
+      <animate attributeName="stroke-dashoffset" from="150" to="0" dur="4.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated data packets flowing along paths -->
+  <g>
+    <!-- Packet 1 -->
+    <circle r="5" fill="url(#packetGradient)" filter="drop-shadow(0 0 4px #22d3ee)">
+      <animateMotion dur="6s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#path1"/>
+      </animateMotion>
+    </circle>
+    <path id="path1" d="M150,80 Q225,70 300,60 Q375,80 450,100 Q525,75 600,50 Q675,65 750,80 Q825,70 900,60 Q975,75 1050,90" fill="none" stroke="none"/>
+    
+    <!-- Packet 2 -->
+    <circle r="4" fill="url(#packetGradient)" filter="drop-shadow(0 0 3px #a855f7)">
+      <animateMotion dur="7s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#path2"/>
+      </animateMotion>
+    </circle>
+    <path id="path2" d="M1050,90 Q975,75 900,60 Q825,70 750,80 Q675,65 600,50 Q525,75 450,100 Q375,80 300,60 Q225,70 150,80" fill="none" stroke="none"/>
+    
+    <!-- Packet 3 (vertical) -->
+    <circle r="3.5" fill="url(#packetGradient)" filter="drop-shadow(0 0 3px #3b82f6)">
+      <animateMotion dur="5s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#path3"/>
+      </animateMotion>
+    </circle>
+    <path id="path3" d="M600,50 L600,210" fill="none" stroke="none"/>
+    
+    <!-- Packet 4 (vertical) -->
+    <circle r="3.5" fill="url(#packetGradient)" filter="drop-shadow(0 0 3px #06b6d4)">
+      <animateMotion dur="5.5s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#path4"/>
+      </animateMotion>
+    </circle>
+    <path id="path4" d="M300,60 Q350,140 400,240" fill="none" stroke="none"/>
+  </g>
+
+  <!-- Pulsing rings around key nodes -->
+  <g>
+    <circle cx="600" cy="50" r="8" fill="none" stroke="#06b6d4" stroke-width="1.5" opacity="0.3">
+      <animate attributeName="r" values="8;25;8" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0;0.4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="210" r="8" fill="none" stroke="#3b82f6" stroke-width="1.5" opacity="0.3">
+      <animate attributeName="r" values="8;25;8" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0;0.4" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- FOREGROUND: Title and Subtitle (always on top, never hidden) -->
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" text-anchor="middle">
+    <!-- Title with gradient -->
+    <text x="600" y="135" font-size="48" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px" paint-order="stroke fill">
+      <textPath href="#titlePath" startOffset="50%" text-anchor="middle">Awesome Open Banking</textPath>
+    </text>
+    <path id="titlePath" d="M100,135 L1100,135" fill="none"/>
+    
+    <!-- Subtitle -->
+    <text x="600" y="185" font-size="22" font-weight="500" fill="url(#subtitleGradient)" letter-spacing="0.3px">
+      Account Linking Ecosystem
+    </text>
+    
+    <!-- Tagline -->
+    <text x="600" y="225" font-size="14" font-weight="400" fill="#64748b" opacity="0.9">
+      SaaS Platforms • Open-Source Connectors • PSD2 • FDX • Financial Data Aggregation
+    </text>
+  </g>
+
+  <!-- Decorative accent bars (static, foreground) -->
+  <g>
+    <rect x="500" y="245" width="200" height="3" rx="1.5" fill="url(#titleGradient)" opacity="0.6"/>
+    <circle cx="500" cy="246.5" r="3" fill="#06b6d4">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="246.5" r="3" fill="#8b5cf6">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Bottom tech tags (foreground) -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">
+    <text x="600" y="280" fill="#475569" opacity="0.7">★ Curated for Fintech Developers • Product Engineers • Banking Infrastructure Teams</text>
+  </g>
+</svg>
