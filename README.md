@@ -66,7 +66,7 @@ The **Open Banking & Account Linking market** is estimated at **$15–20B global
 
 ## Open-Source GitHub Projects 💻
 
-| Stars | Project | Description | License | Language | Last Updated |
+| GitHub_Stars | Project | Description | License | Language | Last Updated |
 |-------|---------|-------------|---------|----------|--------------|
 | [![GitHub Repo stars](https://img.shields.io/github/stars/QuantSingularity/BridgeX?style=social&color=white)](https://github.com/QuantSingularity/BridgeX/stargazers) | **[BridgeX](https://github.com/QuantSingularity/BridgeX)** ⭐ | Open-source **Plaid-style Open Banking API connector** (Node.js, TypeScript, Express). Features: OAuth 2.0 institution linking, normalized accounts/balances/transactions, AES-256 token storage, HMAC-signed webhooks, **sandbox mode** (auto-completes OAuth, deterministic mock data), React admin portal. SDKs: Python & JavaScript. 5 mock institutions (Chase, Wells Fargo, BoA, Barclays, Revolut). | MIT | TypeScript | 2024 |
 | [![GitHub Repo stars](https://img.shields.io/github/stars/ThatsJustCheesy/bilan-mcp?style=social&color=white)](https://github.com/ThatsJustCheesy/bilan-mcp/stargazers) | **[bilan-mcp](https://github.com/ThatsJustCheesy/bilan-mcp)** ⭐ | Local-first, **read-only Open Banking ledger & universal MCP server** for AI agents. Connects EU/EEA accounts free via Enable Banking (PSD2 Restricted Mode) or CSV imports (UK/US). Zero payment scopes, 0700/0600 file perms, masked IBANs, DNS rebinding/CSRF protection, prompt-injection hygiene. Multi-currency, multi-entity (Personal/Business workspaces). MCP tools: overview, accounts, transactions, cashflow, recurring, budget, sync. Node.js 22.13+, SQLite, zero native builds. | MIT | TypeScript | 2024 |
@@ -77,7 +77,7 @@ The **Open Banking & Account Linking market** is estimated at **$15–20B global
 | [![GitHub Repo stars](https://img.shields.io/github/stars/gocardless/bank-account-data?style=social&color=white)](https://github.com/gocardless/bank-account-data/stargazers) | **[GoCardless Bank Account Data](https://github.com/gocardless/bank-account-data)** | Official GoCardless (formerly Nordigen) open banking client libraries. Free tier: 100 req/day, 30-day history. Premium: paid plans. | MIT | Python, JS, Ruby, Java, Go | 2024 |
 | [![GitHub Repo stars](https://img.shields.io/github/stars/plaid/plaid-python?style=social&color=white)](https://github.com/plaid/plaid-python/stargazers) | **[Plaid Python SDK](https://github.com/plaid/plaid-python)** | Official Plaid client library. Not a connector — requires Plaid account. Included for reference. | MIT | Python | 2024 |
 
-> **Sorting**: By GitHub stars (descending). Badges link to each repo's stargazers page. Stars fetched at build time via shields.io.
+> **Sorting**: By GitHub_Stars (descending). Badges link to each repo's stargazers page. GitHub_Stars fetched at build time via shields.io.
 
 ### Additional Strong Open-Source Options 🔍
 
